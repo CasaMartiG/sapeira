@@ -294,7 +294,7 @@ document.getElementById('up').onchange=e=>{if(locked){alert('Els punts estan blo
 document.getElementById('clr').onclick=e=>{if(locked)return;if(e.target.dataset.ok){pos={};save();D.topo.forEach(place);list();txt();e.target.textContent='Treu totes les posicions';delete e.target.dataset.ok}else{e.target.dataset.ok=1;e.target.textContent='Segur? Torna a fer clic'}};
 // GPS: on sóc
 const gpsEl=document.getElementById('gps');
-let wid=null,meM=null,accC=null,follow=true,first=true,lastQ=null,qBusy=false,curR=null,curPoly=null,cadErr=false,wl=null,lastP=null;
+let gpsCount=false,wid=null,meM=null,accC=null,follow=true,first=true,lastQ=null,qBusy=false,curR=null,curPoly=null,cadErr=false,wl=null,lastP=null;
 const dist=(a,b)=>{const R=6371000,r=Math.PI/180,dl=(b[0]-a[0])*r,dg=(b[1]-a[1])*r,x=Math.sin(dl/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(dg/2)**2;return 2*R*Math.asin(Math.sqrt(x))};
 const brg=(a,b)=>{const r=Math.PI/180,y=Math.sin((b[1]-a[1])*r)*Math.cos(b[0]*r),x=Math.cos(a[0]*r)*Math.sin(b[0]*r)-Math.sin(a[0]*r)*Math.cos(b[0]*r)*Math.cos((b[1]-a[1])*r);return(Math.atan2(y,x)/r+360)%360};
 const DIRS=['cap al nord','cap al nord-est',"cap a l'est",'cap al sud-est','cap al sud','cap al sud-oest',"cap a l'oest",'cap al nord-oest'];
@@ -316,7 +316,7 @@ function centerOn(ll,z,anim){map.setView(ll,z,{animate:false});const off=Math.mi
 function gpsBtn(){if(wid===null)return gpsStart();if(!follow){follow=true;gbtn.classList.remove('nof');if(lastP)centerOn(lastP,Math.max(map.getZoom(),17),true);return}gpsStop()}
 function gpsStart(){if(!navigator.geolocation){card('<div class="gh">Aquest navegador no té GPS</div>');return}
  if(!isSecureContext){card('<div class="gh">El GPS no pot funcionar aquí</div><p class="gl">El navegador només dona la ubicació a pàgines obertes amb https. Obre el mapa des de l\'adreça https on l\'has penjat.</p>');return}
- follow=true;first=true;gbtn.classList.add('on');gbtn.classList.remove('nof');card('<div class="gh">Buscant la teva posició…</div><p class="gl gk">Si el navegador et demana permís per a la ubicació, accepta-ho.</p>');
+ follow=true;first=true;gpsCount=true;gbtn.classList.add('on');gbtn.classList.remove('nof');card('<div class="gh">Buscant la teva posició…</div><p class="gl gk">Si el navegador et demana permís per a la ubicació, accepta-ho.</p>');
  wid=navigator.geolocation.watchPosition(onPos,onErr,{enableHighAccuracy:true,maximumAge:3000,timeout:30000});wake()}
 function gpsStop(){if(wid!==null)navigator.geolocation.clearWatch(wid);wid=null;[meM,accC].forEach(x=>x&&map.removeLayer(x));meM=accC=null;lastP=null;gpsEl.classList.remove('on');gbtn.classList.remove('on','nof');try{wl&&wl.release()}catch(e){}wl=null}
 function onErr(e){if(e.code===1){card('<div class="gh">Sense permís d\'ubicació</div><p class="gl">Has de permetre la ubicació per a aquesta pàgina a la configuració del navegador i tornar a tocar el botó.</p>');if(wid!==null)navigator.geolocation.clearWatch(wid);wid=null;gbtn.classList.remove('on','nof')}
@@ -325,6 +325,7 @@ function onPos(p){const ll=[p.coords.latitude,p.coords.longitude],acc=p.coords.a
  if(!meM){accC=L.circle(ll,{radius:acc,color:'#1a73e8',weight:1,fillColor:'#1a73e8',fillOpacity:.12,interactive:false}).addTo(map);meM=L.marker(ll,{icon:L.divIcon({className:'',html:'<div class="me"></div>',iconSize:[18,18],iconAnchor:[9,9]}),zIndexOffset:1000,interactive:false,keyboard:false}).addTo(map)}
  meM.setLatLng(ll);accC.setLatLng(ll).setRadius(acc);
  if(follow){const pt=map.latLngToContainerPoint(ll),sz=map.getSize(),top=sz.y-(gpsEl.offsetHeight||0)-22;if(first||pt.x<sz.x*.2||pt.x>sz.x*.8||pt.y<sz.y*.12||pt.y>top-30)centerOn(ll,first?Math.max(map.getZoom(),17):map.getZoom(),!first)}first=false;
+ if(gpsCount)try{gpsCount=false;window.goatcounter&&goatcounter.count&&goatcounter.count({path:'gps',title:'GPS activat',event:true})}catch(e){}
  render(ll,acc);query(ll,acc)}
 async function query(ll,acc){if(qBusy)return;if(curPoly&&inPoly(ll,curPoly)&&curR)return;
  if(lastQ&&dist(lastQ,ll)<Math.max(8,Math.min(acc,25))&&!cadErr)return;
@@ -368,5 +369,6 @@ if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWor
 
 }
 </script>
+<script data-goatcounter="https://casamartig-toponims.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

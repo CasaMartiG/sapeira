@@ -1,6 +1,6 @@
 // Service worker de l'app Topònims de Sapeira.
 // Si canvies aquest fitxer, puja el número de VERSIO.
-const VERSIO = 'sapeira-v1';
+const VERSIO = 'sapeira-v2';
 const APP = VERSIO + '-app';
 const TESSELES = 'sapeira-tesseles';
 const MAX_TESSELES = 4000;
