@@ -1,0 +1,2649 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H1",
+    "nom": "El Maset de Ramon de Martí",
+    "plafo": "H",
+    "num": 1,
+    "cases": [
+     "Casa Ramon de Martí"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800208"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.778892,
+     42.265442
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H2",
+    "nom": "Casa-Mas de Bepo",
+    "plafo": "H",
+    "num": 2,
+    "cases": [
+     "Mas de Bepo"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800225"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.786209,
+     42.265321
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H3",
+    "nom": "Masia del Mestre",
+    "plafo": "H",
+    "num": 3,
+    "cases": [
+     "Casa del Mestre"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800233"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.787464,
+     42.266123
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H4",
+    "nom": "Tros de Vertet",
+    "plafo": "H",
+    "num": 4,
+    "cases": [
+     "Casa Bertet"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800234"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.788655,
+     42.266147
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H5",
+    "nom": "Rourerta [Rourera?] d'Alfonsa",
+    "plafo": "H",
+    "num": 5,
+    "cases": [
+     "Mas d'Alfonsa"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800235"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.789696,
+     42.26695
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H6",
+    "nom": "Tros de Martí",
+    "plafo": "H",
+    "num": 6,
+    "cases": [
+     "Casa Martí"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800245"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.78976,
+     42.266095
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H7",
+    "nom": "Prat del Torrodà",
+    "plafo": "H",
+    "num": 7,
+    "cases": [
+     "Casa Torrodà"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800246"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.790704,
+     42.265905
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H8",
+    "nom": "El Tossal de Bepo",
+    "plafo": "H",
+    "num": 8,
+    "cases": [
+     "Mas de Bepo"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800243"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.791751,
+     42.266445
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H9",
+    "nom": "El Tossal de Maties",
+    "plafo": "H",
+    "num": 9,
+    "cases": [
+     "Casa Maties"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800242"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.794535,
+     42.265707
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H10",
+    "nom": "Les Basses de Bepo",
+    "plafo": "H",
+    "num": 10,
+    "cases": [
+     "Mas de Bepo"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800247"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.791134,
+     42.264992
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H11",
+    "nom": "Tros de Bepo",
+    "plafo": "H",
+    "num": 11,
+    "cases": [
+     "Mas de Bepo"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800225"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.789943,
+     42.264666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H12",
+    "nom": "Camp del Figuera (Torre del Sinyó)",
+    "plafo": "H",
+    "num": 12,
+    "cases": [
+     "Torre del Senyor"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800254"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.789814,
+     42.263927
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H13",
+    "nom": "Tros del Moliner de Batllevell",
+    "plafo": "H",
+    "num": 13,
+    "cases": [
+     "Mas de Batllevell"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800224"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.788333,
+     42.26444
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H14",
+    "nom": "L'Hort de les Basses de Ramon de Martí",
+    "plafo": "H",
+    "num": 14,
+    "cases": [
+     "Casa Ramon de Martí"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800248"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.792035,
+     42.26469
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H15",
+    "nom": "Horts del Canemà",
+    "plafo": "H",
+    "num": 15,
+    "cases": [],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800251"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.791413,
+     42.264118
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H16",
+    "nom": "Font del Canemà",
+    "plafo": "H",
+    "num": 16,
+    "cases": [],
+    "font": true,
+    "nota": "",
+    "refcat": "25295A02800368"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.792056,
+     42.264189
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H17",
+    "nom": "Tros de Ballasca (Torrodà)",
+    "plafo": "H",
+    "num": 17,
+    "cases": [
+     "Casa Torrodà"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800506"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.790823,
+     42.263339
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H18",
+    "nom": "Font de la Torre del Sinyó",
+    "plafo": "H",
+    "num": 18,
+    "cases": [
+     "Torre del Senyor"
+    ],
+    "font": true,
+    "nota": "",
+    "refcat": "25295A02800368"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.794717,
+     42.263339
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H19",
+    "nom": "Torre del Sinyó",
+    "plafo": "H",
+    "num": 19,
+    "cases": [
+     "Torre del Senyor"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800368"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.794781,
+     42.262131
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H20",
+    "nom": "Tossal del Torrodà",
+    "plafo": "H",
+    "num": 20,
+    "cases": [
+     "Casa Torrodà"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800371"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.795661,
+     42.264098
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H21",
+    "nom": "Barranc de les Solanes",
+    "plafo": "H",
+    "num": 21,
+    "cases": [],
+    "font": false,
+    "nota": "",
+    "refcat": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.786563,
+     42.263338
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H22",
+    "nom": "La Plana de Macià",
+    "plafo": "H",
+    "num": 22,
+    "cases": [
+     "Casa Macià"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800182"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.778291,
+     42.263471
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H23",
+    "nom": "El Maset de Beranuy",
+    "plafo": "H",
+    "num": 23,
+    "cases": [
+     "Casa Beranuy"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800209"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.779707,
+     42.263003
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H24",
+    "nom": "Freixenet del Torrodà",
+    "plafo": "H",
+    "num": 24,
+    "cases": [
+     "Casa Torrodà"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800221"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.781478,
+     42.263266
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H25",
+    "nom": "Camp de Beranuy",
+    "plafo": "H",
+    "num": 25,
+    "cases": [
+     "Casa Beranuy"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800219"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.782261,
+     42.262082
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H26",
+    "nom": "Freixenet del Torodà",
+    "plafo": "H",
+    "num": 26,
+    "cases": [
+     "Casa Torrodà"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800218"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.783623,
+     42.262686
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H27",
+    "nom": "Freixenet de Duardo",
+    "plafo": "H",
+    "num": 27,
+    "cases": [
+     "Casa Eduardo"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800216"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.783859,
+     42.261415
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H28",
+    "nom": "Tros de la Torre del Sinyó",
+    "plafo": "H",
+    "num": 28,
+    "cases": [
+     "Torre del Senyor"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800223"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.786885,
+     42.261431
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H29",
+    "nom": "Font de la Verneda",
+    "plafo": "H",
+    "num": 29,
+    "cases": [],
+    "font": true,
+    "nota": "",
+    "refcat": "25295A02800257"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.789149,
+     42.260262
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H30",
+    "nom": "La Plana de Martí",
+    "plafo": "H",
+    "num": 30,
+    "cases": [
+     "Casa Martí"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800180"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.779257,
+     42.261089
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H31",
+    "nom": "La Verneda de Martí",
+    "plafo": "H",
+    "num": 31,
+    "cases": [
+     "Casa Martí"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800175"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.777819,
+     42.261081
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H32",
+    "nom": "Bareda de Jumperna",
+    "plafo": "H",
+    "num": 32,
+    "cases": [
+     "Casa Jumperna"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800177"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.778034,
+     42.26
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H33",
+    "nom": "La Cometa del Torrodà",
+    "plafo": "H",
+    "num": 33,
+    "cases": [
+     "Casa Torrodà"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800211"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.781671,
+     42.260159
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H34",
+    "nom": "Font de la Cometa",
+    "plafo": "H",
+    "num": 34,
+    "cases": [],
+    "font": true,
+    "nota": "",
+    "refcat": "25295A02800212"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.7821,
+     42.259651
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H35",
+    "nom": "Tossal de Cidal del Mestre",
+    "plafo": "H",
+    "num": 35,
+    "cases": [
+     "Casa del Mestre"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800214"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.783023,
+     42.259078
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H36",
+    "nom": "El Maset de Macià",
+    "plafo": "H",
+    "num": 36,
+    "cases": [
+     "Casa Macià"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800261"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.785319,
+     42.258953
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H37",
+    "nom": "Les Pereretes de Ramon de Martí",
+    "plafo": "H",
+    "num": 37,
+    "cases": [
+     "Casa Ramon de Martí"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800262"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.785018,
+     42.258196
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H38",
+    "nom": "Les Pereretes de Jumperna",
+    "plafo": "H",
+    "num": 38,
+    "cases": [
+     "Casa Jumperna"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800260"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.786434,
+     42.258331
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H39",
+    "nom": "Tros de Simon",
+    "plafo": "H",
+    "num": 39,
+    "cases": [
+     "Casa Simó"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800284"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.788398,
+     42.258292
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H40",
+    "nom": "El Serrat de Gep",
+    "plafo": "H",
+    "num": 40,
+    "cases": [
+     "Casa Gep"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800283"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.7899,
+     42.258983
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H41",
+    "nom": "La Verneda de Sivestre",
+    "plafo": "H",
+    "num": 41,
+    "cases": [
+     "Casa Sivestre"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800287"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.791198,
+     42.259412
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H42",
+    "nom": "Serrat de Foquinet",
+    "plafo": "H",
+    "num": 42,
+    "cases": [
+     "Casa Foquinet"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800288"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.792013,
+     42.258935
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H43",
+    "nom": "Serrat de Martí",
+    "plafo": "H",
+    "num": 43,
+    "cases": [
+     "Casa Martí"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800289"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.792518,
+     42.259492
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H44",
+    "nom": "La Pequera [Peguera] de Ramon de Martí",
+    "plafo": "H",
+    "num": 44,
+    "cases": [
+     "Casa Ramon de Martí"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800303"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.793698,
+     42.259182
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H45",
+    "nom": "La Peguera de Foquinet",
+    "plafo": "H",
+    "num": 45,
+    "cases": [
+     "Casa Foquinet"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800302"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.794492,
+     42.258435
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H46",
+    "nom": "Font de Peguera",
+    "plafo": "H",
+    "num": 46,
+    "cases": [],
+    "font": true,
+    "nota": "",
+    "refcat": "25295A02800302"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.794749,
+     42.258872
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H47",
+    "nom": "La Peguera de Fina",
+    "plafo": "H",
+    "num": 47,
+    "cases": [
+     "Casa Fina"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800293"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.795629,
+     42.259023
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H48",
+    "nom": "El Puyol de Botigué",
+    "plafo": "H",
+    "num": 48,
+    "cases": [
+     "Casa Botigué"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800301"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.795114,
+     42.257823
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H49",
+    "nom": "Tros de la Simoneta",
+    "plafo": "H",
+    "num": 49,
+    "cases": [
+     "Casa la Simoneta"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800300"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.795715,
+     42.257163
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H50",
+    "nom": "El Serrat de Bertet",
+    "plafo": "H",
+    "num": 50,
+    "cases": [
+     "Casa Bertet"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800315"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.793612,
+     42.257132
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H51",
+    "nom": "El Serrat de Garcia",
+    "plafo": "H",
+    "num": 51,
+    "cases": [
+     "Casa Garcia"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800304"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.792679,
+     42.258014
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H52",
+    "nom": "La Coma de Martí",
+    "plafo": "H",
+    "num": 52,
+    "cases": [
+     "Casa Martí"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800306"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.792013,
+     42.257585
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H53",
+    "nom": "Les Boïguetes del Majo",
+    "plafo": "H",
+    "num": 53,
+    "cases": [
+     "Casa el Majo"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800282"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.791166,
+     42.258133
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H54",
+    "nom": "Les Boïguetes del Mestre",
+    "plafo": "H",
+    "num": 54,
+    "cases": [
+     "Casa del Mestre"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800316"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.794384,
+     42.256432
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H55",
+    "nom": "El Puyol de Maties",
+    "plafo": "H",
+    "num": 55,
+    "cases": [
+     "Casa Maties"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800314"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.79446,
+     42.255888
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H56",
+    "nom": "La Coma del Torrodà",
+    "plafo": "H",
+    "num": 56,
+    "cases": [
+     "Casa Torrodà"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800308"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.792485,
+     42.256273
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H57",
+    "nom": "La Coma de Bertet",
+    "plafo": "H",
+    "num": 57,
+    "cases": [
+     "Casa Bertet"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800309"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.790855,
+     42.256607
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H58",
+    "nom": "So de Casetà de Martí",
+    "plafo": "H",
+    "num": 58,
+    "cases": [
+     "Casa Martí"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800280"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.789868,
+     42.256798
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H59",
+    "nom": "El Segalà de Jumperna",
+    "plafo": "H",
+    "num": 59,
+    "cases": [
+     "Casa Jumperna"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800278"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.788451,
+     42.25714
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H60",
+    "nom": "Rourera de Foquinet",
+    "plafo": "H",
+    "num": 60,
+    "cases": [
+     "Casa Foquinet"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800270"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.787271,
+     42.257283
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H61",
+    "nom": "Les Pereretes de Fina",
+    "plafo": "H",
+    "num": 61,
+    "cases": [
+     "Casa Fina"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800269"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.785587,
+     42.256173
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H62",
+    "nom": "Les Pereretes de Coró",
+    "plafo": "H",
+    "num": 62,
+    "cases": [
+     "Casa Coró"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800266"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.784128,
+     42.257108
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H63",
+    "nom": "Bancal de Puxero",
+    "plafo": "H",
+    "num": 63,
+    "cases": [
+     "Casa Puxero"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800423"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.785007,
+     42.255018
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H64",
+    "nom": "El Clot de l'Era",
+    "plafo": "H",
+    "num": 64,
+    "cases": [],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800271"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.787239,
+     42.255443
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H65",
+    "nom": "La Font de Pereta",
+    "plafo": "H",
+    "num": 65,
+    "cases": [],
+    "font": true,
+    "nota": "",
+    "refcat": "25295A02800423"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.786585,
+     42.255253
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H66",
+    "nom": "La Font Vella",
+    "plafo": "H",
+    "num": 66,
+    "cases": [],
+    "font": true,
+    "nota": "Potser és la font del lloc, la que dona nom al carrer de la Font",
+    "refcat": "25295A02800272"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.78666,
+     42.254536
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H67",
+    "nom": "Les Espones de Botigué",
+    "plafo": "H",
+    "num": 67,
+    "cases": [
+     "Casa Botigué"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800311"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.790093,
+     42.254708
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H68",
+    "nom": "Sapeira",
+    "plafo": "H",
+    "num": 68,
+    "cases": [],
+    "font": false,
+    "nota": "",
+    "refcat": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.789953,
+     42.253989
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H69",
+    "nom": "Les Espones de Maties",
+    "plafo": "H",
+    "num": 69,
+    "cases": [
+     "Casa Maties"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800313"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.79255,
+     42.254612
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H70",
+    "nom": "Coma de Martinet",
+    "plafo": "H",
+    "num": 70,
+    "cases": [
+     "Casa Martinet"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800313"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.793043,
+     42.255231
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H71",
+    "nom": "El Puyol de Maties",
+    "plafo": "H",
+    "num": 71,
+    "cases": [
+     "Casa Maties"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800321"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.79506,
+     42.255057
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H72",
+    "nom": "Les Alzines de la Costa",
+    "plafo": "H",
+    "num": 72,
+    "cases": [],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800414"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.795393,
+     42.254039
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H73",
+    "nom": "El Solanet de Sapeira",
+    "plafo": "H",
+    "num": 73,
+    "cases": [],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02900120"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.792153,
+     42.253442
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H74",
+    "nom": "Les eres de Maties i Garcia",
+    "plafo": "H",
+    "num": 74,
+    "cases": [
+     "Casa Maties",
+     "Casa Garcia"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02900103"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.790458,
+     42.253085
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H75",
+    "nom": "Serrat de l'Abeller",
+    "plafo": "H",
+    "num": 75,
+    "cases": [],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02900102"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.788441,
+     42.252989
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H76",
+    "nom": "Vinya de Martí",
+    "plafo": "H",
+    "num": 76,
+    "cases": [
+     "Casa Martí"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02900098"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.786542,
+     42.252053
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H77",
+    "nom": "Camí de Sapeira a Orrit",
+    "plafo": "H",
+    "num": 77,
+    "cases": [],
+    "font": false,
+    "nota": "",
+    "refcat": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.786123,
+     42.252624
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H78",
+    "nom": "Cementiri",
+    "plafo": "H",
+    "num": 78,
+    "cases": [],
+    "font": false,
+    "nota": "",
+    "refcat": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.78283,
+     42.254905
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H79",
+    "nom": "Les Costeres",
+    "plafo": "H",
+    "num": 79,
+    "cases": [],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800423"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.780019,
+     42.2545
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H80",
+    "nom": "L'Oliverada de Martinet",
+    "plafo": "H",
+    "num": 80,
+    "cases": [
+     "Casa Martinet"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02900089"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.783634,
+     42.251711
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H81",
+    "nom": "Olivers de Miquel",
+    "plafo": "H",
+    "num": 81,
+    "cases": [
+     "Casa Miquel"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02900088"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.78077,
+     42.252005
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H82",
+    "nom": "Olivers del Torrodà",
+    "plafo": "H",
+    "num": 82,
+    "cases": [
+     "Casa Torrodà"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02900084"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.779225,
+     42.251878
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H83",
+    "nom": "Barranc de Canarill",
+    "plafo": "H",
+    "num": 83,
+    "cases": [],
+    "font": false,
+    "nota": "",
+    "refcat": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.78799,
+     42.251098
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "H84",
+    "nom": "Los Camps de Botigué, Garcia, Fina i Rei",
+    "plafo": "H",
+    "num": 84,
+    "cases": [
+     "Casa Botigué",
+     "Casa Garcia",
+     "Casa Fina",
+     "Casa Rei"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02900137"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.794063,
+     42.251863
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I1",
+    "nom": "Font d'Empinet",
+    "plafo": "I",
+    "num": 1,
+    "cases": [],
+    "font": true,
+    "nota": "",
+    "refcat": "25295A02800374"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.797818,
+     42.266538
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I2",
+    "nom": "Empinet de Martí",
+    "plafo": "I",
+    "num": 2,
+    "cases": [
+     "Casa Martí"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800239"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.800049,
+     42.266932
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I3",
+    "nom": "Empinet de Bertet",
+    "plafo": "I",
+    "num": 3,
+    "cases": [
+     "Casa Bertet"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800385"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.801809,
+     42.26609
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I4",
+    "nom": "Empinet de Borrell",
+    "plafo": "I",
+    "num": 4,
+    "cases": [
+     "Casa Borrell"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800388"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.802538,
+     42.265645
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I5",
+    "nom": "Les Collades de Batllevell",
+    "plafo": "I",
+    "num": 5,
+    "cases": [
+     "Mas de Batllevell"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800375"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.797764,
+     42.264582
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I6",
+    "nom": "Roureres de Sapeira",
+    "plafo": "I",
+    "num": 6,
+    "cases": [],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800390"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.8002,
+     42.264962
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I7",
+    "nom": "Tros de Fina",
+    "plafo": "I",
+    "num": 7,
+    "cases": [
+     "Casa Fina"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800392"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.801272,
+     42.263182
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I8",
+    "nom": "Bancalades de Garcia (Llapòs)",
+    "plafo": "I",
+    "num": 8,
+    "cases": [
+     "Casa Garcia"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800396"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.803815,
+     42.264991
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I9",
+    "nom": "Tossal del Majo",
+    "plafo": "I",
+    "num": 9,
+    "cases": [
+     "Casa el Majo"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800399"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.805682,
+     42.265341
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I10",
+    "nom": "Serrat de Jumperna",
+    "plafo": "I",
+    "num": 10,
+    "cases": [
+     "Casa Jumperna"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800400"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.806851,
+     42.264432
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I11",
+    "nom": "Bancalades de Jumperna",
+    "plafo": "I",
+    "num": 11,
+    "cases": [
+     "Casa Jumperna"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800400"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.806015,
+     42.263307
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I12",
+    "nom": "Font de Llapòs",
+    "plafo": "I",
+    "num": 12,
+    "cases": [],
+    "font": true,
+    "nota": "",
+    "refcat": "25295A02800400"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.806165,
+     42.262526
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I13",
+    "nom": "Llapòs de Borrell",
+    "plafo": "I",
+    "num": 13,
+    "cases": [
+     "Casa Borrell"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800401"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.804416,
+     42.262044
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I14",
+    "nom": "Tros de Tarraubella del Castellet",
+    "plafo": "I",
+    "num": 14,
+    "cases": [
+     "Casa Tarraubella (Castellet)"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A03600384"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.810993,
+     42.264054
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I15",
+    "nom": "Els Planells de la Torre del Sinyó",
+    "plafo": "I",
+    "num": 15,
+    "cases": [
+     "Torre del Senyor"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800405"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.810242,
+     42.262536
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I16",
+    "nom": "Serrat de Llapòs",
+    "plafo": "I",
+    "num": 16,
+    "cases": [],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800406"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.808257,
+     42.260938
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I17",
+    "nom": "Corral de Batllevell",
+    "plafo": "I",
+    "num": 17,
+    "cases": [
+     "Mas de Batllevell"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800338"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.80462,
+     42.260355
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I18",
+    "nom": "Les Alzinetes de Batllevell",
+    "plafo": "I",
+    "num": 18,
+    "cases": [
+     "Mas de Batllevell"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800340"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.803204,
+     42.26118
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I19",
+    "nom": "Les Alzinetes de Ramon de Martí",
+    "plafo": "I",
+    "num": 19,
+    "cases": [
+     "Casa Ramon de Martí"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800342"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.802581,
+     42.260163
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I20",
+    "nom": "Boscarrós de Bertet",
+    "plafo": "I",
+    "num": 20,
+    "cases": [
+     "Casa Bertet"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800347"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.801616,
+     42.260481
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I21",
+    "nom": "Font de la Cabana",
+    "plafo": "I",
+    "num": 21,
+    "cases": [],
+    "font": true,
+    "nota": "Probablement és la font de la Cabana de Cors del Llibre de memòries, amb què es podia regar la heretat de la Torre (f. 31)",
+    "refcat": "25295A02800331"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.800017,
+     42.259566
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I22",
+    "nom": "Nixola de Duardo",
+    "plafo": "I",
+    "num": 22,
+    "cases": [
+     "Casa Eduardo"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800295"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.796959,
+     42.259638
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I23",
+    "nom": "Nixola de Miquel",
+    "plafo": "I",
+    "num": 23,
+    "cases": [
+     "Casa Miquel"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800331"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.798719,
+     42.258764
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I24",
+    "nom": "Nixola del Majo",
+    "plafo": "I",
+    "num": 24,
+    "cases": [
+     "Casa el Majo"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800332"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.800135,
+     42.25886
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I25",
+    "nom": "Els Gargallons de Bertet",
+    "plafo": "I",
+    "num": 25,
+    "cases": [
+     "Casa Bertet"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800325"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.801594,
+     42.257746
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I26",
+    "nom": "Font de l'Obac",
+    "plafo": "I",
+    "num": 26,
+    "cases": [],
+    "font": true,
+    "nota": "",
+    "refcat": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.803944,
+     42.25696
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I27",
+    "nom": "Serrat de Genaro",
+    "plafo": "I",
+    "num": 27,
+    "cases": [
+     "Casa Genaro"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800324"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.800307,
+     42.256556
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I28",
+    "nom": "Costerots de Martí",
+    "plafo": "I",
+    "num": 28,
+    "cases": [
+     "Casa Martí"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800323"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.798419,
+     42.255983
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I29",
+    "nom": "Nixola de Maties",
+    "plafo": "I",
+    "num": 29,
+    "cases": [
+     "Casa Maties"
+    ],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800331"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.797539,
+     42.257802
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I30",
+    "nom": "La Colladeta",
+    "plafo": "I",
+    "num": 30,
+    "cases": [],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800414"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.797828,
+     42.253924
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I31",
+    "nom": "La Solana del Davall",
+    "plafo": "I",
+    "num": 31,
+    "cases": [],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02900128"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.80183,
+     42.25395
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I32",
+    "nom": "El Picó de l'Àliga",
+    "plafo": "I",
+    "num": 32,
+    "cases": [],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800414"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.803558,
+     42.254496
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I33",
+    "nom": "El Grauet",
+    "plafo": "I",
+    "num": 33,
+    "cases": [],
+    "font": false,
+    "nota": "Potser hi havia la font del Grehuet del plànol de 1891",
+    "refcat": "25295A02800414"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.805323,
+     42.254014
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I34",
+    "nom": "L'Obac de Llapòs",
+    "plafo": "I",
+    "num": 34,
+    "cases": [],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02800414"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.806572,
+     42.256078
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I35",
+    "nom": "L'Obac del Teix",
+    "plafo": "I",
+    "num": 35,
+    "cases": [],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02900129"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.808654,
+     42.2518
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I36",
+    "nom": "El Teix",
+    "plafo": "I",
+    "num": 36,
+    "cases": [],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02900130"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.810757,
+     42.249114
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I37",
+    "nom": "La Serreta del Teix",
+    "plafo": "I",
+    "num": 37,
+    "cases": [],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02900130"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.803719,
+     42.249798
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I38",
+    "nom": "Els Malls",
+    "plafo": "I",
+    "num": 38,
+    "cases": [],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02900130"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.800307,
+     42.250815
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "I39",
+    "nom": "La Coveta de l'Escala",
+    "plafo": "I",
+    "num": 39,
+    "cases": [],
+    "font": false,
+    "nota": "",
+    "refcat": "25295A02900140"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.798118,
+     42.250052
+    ]
+   }
+  }
+ ]
+}

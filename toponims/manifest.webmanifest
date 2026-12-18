@@ -1,0 +1,16 @@
+{
+ "name": "Topònims de Sapeira",
+ "short_name": "Sapeira",
+ "description": "Mapa dels topònims i les finques del terme de Sapeira, amb GPS.",
+ "lang": "ca",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#24382a",
+ "theme_color": "#24382a",
+ "icons": [
+  {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+  {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+  {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+ ]
+}
