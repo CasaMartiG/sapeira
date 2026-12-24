@@ -1541,12 +1541,28 @@ function pushFront(e){ queue.unshift(e); }
 function jugaBatalla(any,params,done){
   const q=new URLSearchParams(Object.assign({joc:1},params)).toString();
   const ov=document.createElement("div"); ov.style.cssText="position:fixed;inset:0;z-index:99999;background:#2b2117";
-  ov.innerHTML=`<iframe src="batalla/batalla_${any}.html?${q}" style="width:100%;height:100%;border:0;display:block"></iframe><div id="batErr" style="display:none;position:absolute;inset:0;align-items:center;justify-content:center;color:#f4ead0;font:18px Georgia;text-align:center;padding:20px">No s'ha pogut obrir la batalla (falta el fitxer batalla/batalla_${any}.html).<br><br><button class="b" id="batTanca">Torna al joc</button></div>`;
+  ov.innerHTML=`<iframe style="width:100%;height:100%;border:0;display:block"></iframe><div id="batErr" style="display:none;position:absolute;inset:0;align-items:center;justify-content:center;color:#f4ead0;font:18px Georgia;text-align:center;padding:20px">No s'ha pogut obrir la batalla (falta el fitxer batalla/batalla_${any}.html).<br><br><button class="b" id="batTanca">Torna al joc</button></div>`;
   document.body.appendChild(ov); let res=null, fet=false;
   const tanca=r=>{ if(fet) return; fet=true; removeEventListener("message",on); ov.remove(); done(r); };
   const on=e=>{ const d=e.data||{}; if(+d.any!==any) return; if(d.tipus==="sapeira-batalla") res=d; if(d.tipus==="sapeira-batalla-tanca") tanca(d.acabada?Object.assign({},res,d):null); };
   addEventListener("message",on);
   const ifr=ov.querySelector("iframe"); ifr.onload=()=>{ try{ if(!ifr.contentWindow.SIM) throw 0; }catch(e){ if(e===0){ ov.querySelector("#batErr").style.display="flex"; ov.querySelector("#batTanca").onclick=()=>tanca(null); } } };
+  introBatalla(any,ov,()=>{ ifr.src=`batalla/batalla_${any}.html?${q}`; });
+}
+/* Vídeo d'introducció de 10 s: batalla/intro_ANY.mp4 (al mòbil, intro_ANY_mobil.mp4).
+   En acabar, en prémer «Salta» o si el vídeo falla o triga massa, s'obre la batalla. */
+function introBatalla(any,ov,obre){
+  const mob=matchMedia("(pointer:coarse)").matches||Math.min(innerWidth,innerHeight)<700;
+  const w=document.createElement("div"); w.style.cssText="position:absolute;inset:0;background:#000;z-index:2";
+  w.innerHTML=`<video playsinline webkit-playsinline preload="auto" style="width:100%;height:100%;object-fit:contain;display:block"></video><button class="b" style="position:absolute;right:16px;top:16px;width:auto">Salta ▸</button>`;
+  const v=w.querySelector("video"); let fet=false, t=0;
+  const fi=()=>{ if(fet) return; fet=true; clearTimeout(t); v.pause(); v.removeAttribute("src"); v.load(); w.remove(); obre(); };
+  const espera=ms=>{ clearTimeout(t); t=setTimeout(fi,ms); };
+  v.onended=v.onerror=fi; w.querySelector("button").onclick=fi;
+  v.onplaying=v.ontimeupdate=()=>{ if(!fet) espera(6000); };
+  v.muted=!soundOn; v.src=`batalla/intro_${any}${mob?"_mobil":""}.mp4`;
+  ov.appendChild(w); espera(8000);
+  const p=v.play(); if(p) p.catch(()=>{ if(fet) return; v.muted=true; const p2=v.play(); if(p2) p2.catch(fi); });
 }
 function resumBatalla(r){
   if(!r) return `<p class="note">Heu deixat la batalla sense acabar.</p>`;
