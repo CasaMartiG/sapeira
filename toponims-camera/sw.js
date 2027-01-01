@@ -1,5 +1,5 @@
 // Primer la xarxa (versio nova); sense cobertura, la copia desada
-const C='finques-sapeira-1',F=['./','index.html','balco.jpg','manifest.webmanifest','icon-192.png','icon-512.png'];
+const C='finques-sapeira-2',F=['./','index.html','balco.jpg','castell.jpg','bancal.jpg','manifest.webmanifest','icon-192.png','icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith('finques-sapeira-')&&n!==C).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==location.origin)return;
