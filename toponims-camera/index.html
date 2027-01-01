@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="ca"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-title" content="Finques Sapeira">
 <meta name="theme-color" content="#1d2a22"><title>Les finques de Sapeira des dels miradors</title>
 <style>
 :root{--fosc:#1d2a22;--clar:#f6f3ea;--groc:#f2c14e}
@@ -26,6 +27,7 @@ a{color:var(--groc)}textarea{width:100%;height:90px;background:#27372d;color:inh
 <section class="mir"><img id="mini" alt="Vista des del balcó, amb la Torre del Senyor al mig"><div><h2>El balcó</h2><button class="p" id="bFoto">Mira la foto amb els noms</button><button id="bCam">Obre la càmera (només des del balcó)</button></div></section>
 <section class="mir"><div><h2>Mirador del Castell</h2><p class="s">Falten les fotos.</p></div></section>
 <section class="mir"><div><h2>Mirador del bancal</h2><p class="s">Falten les fotos.</p></div></section>
+<button id="inst" hidden>Instal·la l'aplicació</button>
 <p class="s">Les imatges de la càmera no surten del teu mòbil.</p></div></div>
 <div id="top" hidden><span id="st"></span><span id="rb"></span></div><div id="avis" hidden></div>
 <div id="bot" hidden><button id="bIni">Miradors</button><button id="bT">Torre</button><button id="bE">Corregeix</button><button id="bC" class="p">Calibra</button></div>
@@ -113,5 +115,8 @@ $('bCam').onclick=async()=>{let ok=true,ce='';
  try{const s=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:'environment'},width:{ideal:1920},height:{ideal:1080}},audio:false});$('vid').srcObject=s;$('vid').play().catch(()=>{})}catch(e){ce='No s’ha pogut obrir la càmera. Dona-li permís al navegador i torna-ho a provar.'}
  calib=false;yaw0=pit0=0;entra('cam');err=ce;if(!ce){mostra();obre('cal')}
  setTimeout(()=>{if(mode==='cam'&&!M){obre('');err=ok?'Aquest aparell no dona l’orientació. Fes servir la foto.':'Falta el permís dels sensors de moviment.'}},3500)};
+let pi=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();pi=e;$('inst').hidden=false});addEventListener('appinstalled',()=>$('inst').hidden=true);
+$('inst').onclick=()=>{if(pi){pi.prompt();pi=null;$('inst').hidden=true}};
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 mida();pinta();
 </script></body></html>
